@@ -80,7 +80,6 @@ $RECYCLE.BIN/
 
 # ========== Environment & Secrets ==========
 # 环境配置（不要提交包含敏感信息的配置）
-.env
 .env.local
 .env.*.local
 
