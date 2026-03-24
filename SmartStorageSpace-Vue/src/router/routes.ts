@@ -5,7 +5,7 @@ const routes: RouteRecordRaw[] = [
     path: '/',
     name: 'Home',
     component: () => import('@/views/home/Home.vue'),
-    meta: { title: '智存空间', public: true }
+    meta: { title: '云巢驿站 CloudNest Hub', public: true }
   },
   {
     path: '/login',

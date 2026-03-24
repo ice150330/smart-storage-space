@@ -52,7 +52,7 @@ const faqItems = ref([
   },
   {
     question: '格子可以存放哪些物品？',
-    answer: '智存空间提供安全可靠的存储环境，适合存放行李、书籍、衣物、生活用品等各类物品。',
+    answer: '云巢驿站提供安全可靠的存储环境，适合存放行李、书籍、衣物、生活用品等各类物品。',
     open: false
   },
   {
@@ -175,7 +175,7 @@ function scrollToSection(event: MouseEvent, sectionId: string) {
           <div class="logo-icon">
             <SvgIcon name="box" :size="24" />
           </div>
-          <span class="logo-text">智存空间</span>
+              <span class="logo-text">云巢驿站</span>
         </div>
         <nav class="header-nav">
           <a href="#features" @click="scrollToSection($event, 'features')">特色</a>
@@ -200,8 +200,8 @@ function scrollToSection(event: MouseEvent, sectionId: string) {
     <section class="hero-section">
       <div class="hero-content">
         <h1 class="hero-title animate-slide-in-left-elastic">
-          智存空间
-          <span class="highlight">智能存储</span>
+          云巢驿站
+          <span class="highlight">CloudNest Hub</span>
         </h1>
         <p class="hero-subtitle animate-fade-in-up-elastic" style="animation-delay: 150ms;">
           安全可靠的智能存储空间管理解决方案<br/>
@@ -248,7 +248,7 @@ function scrollToSection(event: MouseEvent, sectionId: string) {
     <!-- 优势特点 -->
     <section id="features" class="features-section animate-on-scroll" data-anim-id="features">
       <div class="section-header">
-        <h2 class="section-title">为什么选择智存空间？</h2>
+        <h2 class="section-title">为什么选择云巢驿站？</h2>
         <p class="section-subtitle">四大核心优势，为您提供优质存储服务</p>
       </div>
       <div class="features-grid">
@@ -365,7 +365,7 @@ function scrollToSection(event: MouseEvent, sectionId: string) {
     <section id="scenarios" class="scenarios-section animate-on-scroll" data-anim-id="scenarios">
       <div class="section-header">
         <h2 class="section-title">多元场景 全面覆盖</h2>
-        <p class="section-subtitle">无论您有何种存储需求，智存空间都能为您提供最佳解决方案</p>
+        <p class="section-subtitle">无论您有何种存储需求，云巢驿站都能为您提供最佳解决方案</p>
       </div>
       <div class="scenarios-grid">
         <div 
@@ -413,7 +413,7 @@ function scrollToSection(event: MouseEvent, sectionId: string) {
         <div class="testimonial-card glass-card animate-scale-in-elastic" style="animation-delay: 450ms;">
           <div class="testimonial-content">
             <SvgIcon name="question-filled" class="quote-icon" />
-            <p>智存空间真的帮我解决了大问题，毕业季存放行李再也不用发愁了，价格也很实惠。</p>
+            <p>云巢驿站真的帮我解决了大问题，毕业季存放行李再也不用发愁了，价格也很实惠。</p>
           </div>
           <div class="testimonial-author">
             <div class="author-avatar">李</div>
@@ -471,7 +471,7 @@ function scrollToSection(event: MouseEvent, sectionId: string) {
               <div class="logo-icon">
                 <SvgIcon name="box" :size="20" />
               </div>
-              <span class="logo-text">智存空间</span>
+          <span class="logo-text">云巢驿站</span>
           </div>
           <p class="footer-desc">安全可靠的智能存储空间管理解决方案</p>
         </div>
@@ -491,7 +491,7 @@ function scrollToSection(event: MouseEvent, sectionId: string) {
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2024 智存空间. All rights reserved.</p>
+        <p>© 2024 云巢驿站 CloudNest Hub. All rights reserved.</p>
       </div>
     </footer>
   </div>

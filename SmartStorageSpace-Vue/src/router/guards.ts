@@ -9,7 +9,7 @@ export function setupGuards(router: Router) {
   ) => {
     const userStore = useUserStore()
     
-    document.title = `${to.meta.title || '智存空间'} - 智存空间`
+    document.title = `${to.meta.title || '云巢驿站'} - CloudNest Hub`
     
     if (to.meta.public) {
       return next()

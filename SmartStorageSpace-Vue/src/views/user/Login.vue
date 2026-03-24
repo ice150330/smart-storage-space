@@ -149,7 +149,7 @@ function goToHome() {
               <SvgIcon name="grid" :size="40" />
             </div>
           </div>
-          <h1 class="intro-title animate-fade-in-up-elastic">智存空间</h1>
+            <h1 class="intro-title animate-fade-in-up-elastic">云巢驿站</h1>
           <p class="intro-desc animate-fade-in-up-elastic" style="animation-delay: 150ms;">安全可靠的智能存储空间管理解决方案</p>
           
           <div class="features-grid">
@@ -200,7 +200,7 @@ function goToHome() {
         <div class="form-card glass-card">
           <div class="form-header animate-fade-in-up-elastic" style="animation-delay: 200ms;">
             <h2>{{ isLogin ? '欢迎回来' : '创建账号' }}</h2>
-            <p>{{ isLogin ? '登录您的智存空间账户' : (registerStep === 1 ? '填写基本信息' : '设置账号密码') }}</p>
+            <p>{{ isLogin ? '登录您的云巢驿站账户' : (registerStep === 1 ? '填写基本信息' : '设置账号密码') }}</p>
           </div>
 
           <div class="tab-switch">

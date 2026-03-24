@@ -67,7 +67,7 @@ onUnmounted(() => {
           <path d="M10 8V6C10 4.89543 10.8954 4 12 4H20C21.1046 4 22 4.89543 22 6V8" stroke="currentColor" stroke-width="2"/>
           <circle cx="16" cy="17" r="3" stroke="currentColor" stroke-width="2"/>
         </svg>
-        <span class="logo-text hide-mobile">智存空间</span>
+        <span class="logo-text hide-mobile">云巢驿站</span>
       </div>
     </div>
 

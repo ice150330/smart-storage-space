@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- 云朵+房屋风格 -->
+  <defs>
+    <linearGradient id="homeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0EA5E9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0284C7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="roofGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F97316;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#EA580C;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 背景圆 -->
+  <circle cx="60" cy="60" r="56" fill="url(#homeGrad)"/>
+  
+  <!-- 云朵 -->
+  <path d="M90 55C94.971 55 99 50.971 99 46C99 41.029 94.971 37 90 37C89.1 37 88.2 37.1 87.3 37.28C85.7 32.24 80.9 28.5 75.5 28.5C70.1 28.5 65.3 32.24 63.7 37.28C62.8 37.1 61.9 37 61 37C56.029 37 52 41.029 52 46C52 50.971 56.029 55 61 55H90Z" fill="white"/>
+  
+  <!-- 房屋主体 -->
+  <g transform="translate(35, 52)">
+    <!-- 屋顶 -->
+    <path d="M25 0L50 18L40 18L40 35L10 35L10 18L0 18L25 0Z" fill="url(#roofGrad)"/>
+    <!-- 房屋墙体 -->
+    <rect x="10" y="18" width="30" height="30" rx="3" fill="white"/>
+    <!-- 窗户（格子样式） -->
+    <rect x="15" y="23" width="9" height="9" rx="2" fill="#0EA5E9"/>
+    <rect x="26" y="23" width="9" height="9" rx="2" fill="#0EA5E9"/>
+    <rect x="15" y="34" width="9" height="9" rx="2" fill="#0EA5E9"/>
+    <rect x="26" y="34" width="9" height="9" rx="2" fill="#0EA5E9"/>
+  </g>
+  
+  <!-- 装饰性元素 -->
+  <circle cx="25" cy="30" r="8" fill="white" opacity="0.3"/>
+  <circle cx="95" cy="25" r="5" fill="white" opacity="0.3"/>
+  <circle cx="30" cy="90" r="4" fill="white" opacity="0.2"/>
+</svg>
